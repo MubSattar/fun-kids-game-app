@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KiddoQuest - Smart Learning Adventures for Kids</title>
+  <meta name="description"
+    content="KiddoQuest: Educational games for kids featuring ABC songs, memory games, puzzles, and interactive learning. Perfect for preschool and kindergarten children!" />
+  <meta name="keywords"
+    content="kids learning games, educational apps for children, ABC songs, memory games, preschool learning, kindergarten games, interactive learning" />
+  <meta name="author" content="KiddoQuest" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KiddoQuest - Smart Learning Adventures for Kids" />
+  <meta property="og:description"
+    content="Fun educational games for kids! Learn ABCs, numbers, colors, and more through interactive play." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KiddoQuest - Smart Learning Adventures" />
+  <meta name="twitter:description"
+    content="Educational games for kids featuring ABC songs, memory games, and interactive learning!" />
+
+  <!-- PWA Support -->
+  <meta name="theme-color" content="#ec4899" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fdf2f8;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Fredoka One', cursive;
+    }
+
+    .bounce {
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(-5%);
+      }
+
+      50% {
+        transform: translateY(0);
+      }
+    }
+
+    .wiggle:hover {
+      animation: wiggle 0.3s infinite;
+    }
+
+    @keyframes wiggle {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      25% {
+        transform: rotate(3deg);
+      }
+
+      75% {
+        transform: rotate(-3deg);
+      }
+
+      100% {
+        transform: rotate(0deg);
+      }
+    }
+
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background-color: #f00;
+      animation: fall 3s linear forwards;
+      z-index: 100;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-DWcfXk4X.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>
